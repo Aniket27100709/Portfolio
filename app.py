@@ -85,25 +85,25 @@ PROJECTS: list[dict[str, object]] = [
     {
         "title":"Mental Health Insights App",
         "description":"",
-        "image":r"C:\Users\ar101\OneDrive\Desktop\streamlit\images\a.png",
+        "image":"images/a.png",
         "url":"https://mental-health-insight-1.onrender.com/"
     },
     {
         "title":"RecapP",
         "description":"",
-        "image":r"C:\Users\ar101\OneDrive\Desktop\streamlit\images\b.png",
+        "image":"images/b.png",
         "url":"https://recapp-app.onrender.com"
     },
     {
         "title":"Spotify Recomendation app",
         "description":"",
-        "image":r"C:\Users\ar101\OneDrive\Desktop\streamlit\images\c.png",
+        "image":"images/c.png",
         "url":"https://aniket27100709-spotif2-app2-n0ycrn.streamlit.app/"
     },
     {
         "title":"Weather Forecast Application",
         "description":"",
-        "image":r"C:\Users\ar101\OneDrive\Desktop\streamlit\images\d.png",
+        "image":"images/d.png",
         "url":"https://aniket27100709-weather-forecast-fore-2n8roo.streamlit.app/"
     }
 ]
